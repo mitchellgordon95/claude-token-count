@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T17:09:49.033Z",
+ "generated_at": "2026-12-02T03:11:52.594Z",
  "measured_plan": "pro",
  "plans": {
   "pro": {
@@ -118,31 +118,31 @@
  },
  "weekly": {
   "claude-sonnet-5-5": {
-   "windows_per_week": 14.202495567680364,
-   "output_equiv_tokens": 13885773.843281161,
-   "output_equiv_tokens_low": 12303850.240882043,
-   "output_equiv_tokens_high": 15934494.574257072,
-   "usd_at_list": 138.85773843281163,
-   "runs": 81,
+   "windows_per_week": 14.353083310123214,
+   "output_equiv_tokens": 14033003.414673537,
+   "output_equiv_tokens_low": 12425595.515229076,
+   "output_equiv_tokens_high": 16118081.002786834,
+   "usd_at_list": 140.33003414673536,
+   "runs": 82,
    "weekly_points_moved": 70
   },
   "claude-opus-5-5": {
-   "windows_per_week": 14.202495567680364,
-   "output_equiv_tokens": 7902632.994531349,
-   "output_equiv_tokens_low": 7002333.033129044,
-   "output_equiv_tokens_high": 9068595.23962614,
-   "usd_at_list": 158.05265989062698,
-   "runs": 81,
+   "windows_per_week": 14.353083310123214,
+   "output_equiv_tokens": 7986423.878769254,
+   "output_equiv_tokens_low": 7071620.365102168,
+   "output_equiv_tokens_high": 9173077.437292743,
+   "usd_at_list": 159.72847757538509,
+   "runs": 82,
    "weekly_points_moved": 70
   }
  },
  "weekly_pooled": {
-  "runs": 81,
-  "points_5h_spent": 994.1746897376255,
+  "runs": 82,
+  "points_5h_spent": 1004.7158317086249,
   "weekly_points_moved": 70,
-  "windows_per_week": 14.202495567680364,
-  "windows_per_week_low": 12.584489743514247,
-  "windows_per_week_high": 16.297945733403697
+  "windows_per_week": 14.353083310123214,
+  "windows_per_week_low": 12.709011915545474,
+  "windows_per_week_high": 16.485719599441552
  },
  "model_ratios": {
   "claude-sonnet-5-5/claude-opus-5-5": {
@@ -1192,6 +1192,32 @@
      "input": 4,
      "cache_read": 0.2
     }
+   },
+   {
+    "date": "2026-12-02",
+    "model": "claude-opus-5-5",
+    "source": "output run this day; input and cache weights carried",
+    "runs": [
+     "2026-12-02T03-05-51-output-daily"
+    ],
+    "modes": [
+     "output"
+    ],
+    "window": {
+     "output_equiv_tokens": 647126.7384575687,
+     "usd_at_list": 12.942534769151374,
+     "cache_read_equiv_tokens": 187753524.73139182
+    },
+    "points_per_million": {
+     "output": 154.52923524432126,
+     "input_or_cache_write": 35.975533543419836,
+     "cache_read": 0.5326131700753115
+    },
+    "list_price_per_million": {
+     "output": 20,
+     "input": 4,
+     "cache_read": 0.2
+    }
    }
   ]
  },
@@ -1279,7 +1305,8 @@
    "2026-11-30T17-04-06-output-daily",
    "2026-12-01T03-06-04-output-daily",
    "2026-12-01T10-13-13-output-monthly-full",
-   "2026-12-01T17-05-56-output-daily"
+   "2026-12-01T17-05-56-output-daily",
+   "2026-12-02T03-05-51-output-daily"
   ]
  }
 }
