@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T03:11:40.838Z",
+ "generated_at": "2026-12-22T17:10:15.048Z",
  "measured_plan": "pro",
  "plans": {
   "pro": {
@@ -1862,7 +1862,8 @@
    "2026-12-21T17-03-33-output-daily"
   ],
   "claude-opus-5-6": [
-   "2026-12-22T03-03-57-output-daily"
+   "2026-12-22T03-03-57-output-daily",
+   "2026-12-22T17-04-16-output-daily"
   ]
  }
 }
