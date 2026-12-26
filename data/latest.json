@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T03:11:21.270Z",
- "runs": 130,
+ "generated_at": "2026-12-26T17:10:53.042Z",
+ "runs": 131,
  "headline": {
-  "id": "2026-12-26T03-03-39-output-daily",
-  "started_at": "2026-12-26T03:03:39.102Z",
-  "ended_at": "2026-12-26T03:11:21.247Z",
+  "id": "2026-12-26T17-03-16-output-daily",
+  "started_at": "2026-12-26T17:03:16.449Z",
+  "ended_at": "2026-12-26T17:10:53.019Z",
   "mode": "output",
   "model": "opus",
   "effort": "low",
@@ -18,42 +18,42 @@
   "totals": {
    "calls": 12,
    "ok": 12,
-   "input": 5807,
+   "input": 5795,
    "cache_write": 0,
    "cache_read": 0,
-   "output": 91844,
-   "thinking": 879,
-   "cost_usd": 1.860108,
-   "ms": 886341
+   "output": 92135,
+   "thinking": 922,
+   "cost_usd": 1.8658800000000002,
+   "ms": 890262
   },
-  "pct_per_million_output": 76.21619267453508,
-  "pct_per_usd": 3.7632223505301843,
+  "pct_per_million_output": 75.97547077657785,
+  "pct_per_usd": 3.751581023431303,
   "estimates": {
    "five_hour": {
     "pre": 0,
     "post": 7,
     "delta": 7,
     "method": "stepfit",
-    "output_tokens": 1407749.990317392,
-    "usd": 28.469552513790056,
-    "output_tokens_low": 1148050,
-    "output_tokens_high": 1530733.3333333333,
+    "output_tokens": 1403399.750497635,
+    "usd": 28.38198432980767,
+    "output_tokens_low": 1151687.5,
+    "output_tokens_high": 1535583.3333333333,
     "stepfit": {
      "crossings": 5,
-     "output_tokens": 1407749.990317392,
-     "usd": 28.469552513790056,
-     "r2": 0.9831609141974231,
-     "delta_fit": 6.533674876340268
+     "output_tokens": 1403399.750497635,
+     "usd": 28.38198432980767,
+     "r2": 0.9829630622279312,
+     "delta_fit": 6.574170355102315
     }
    },
    "seven_day": {
-    "pre": 6,
+    "pre": 7,
     "post": 7,
-    "delta": 1,
-    "method": "simple",
-    "output_tokens": 9184400,
-    "usd": 186.01080000000002,
-    "output_tokens_low": 4592200,
+    "delta": 0,
+    "method": null,
+    "output_tokens": null,
+    "usd": null,
+    "output_tokens_low": null,
     "output_tokens_high": null,
     "stepfit": null
    }
@@ -61,9 +61,9 @@
  },
  "latest_by_mode": {
   "output": {
-   "id": "2026-12-26T03-03-39-output-daily",
-   "started_at": "2026-12-26T03:03:39.102Z",
-   "ended_at": "2026-12-26T03:11:21.247Z",
+   "id": "2026-12-26T17-03-16-output-daily",
+   "started_at": "2026-12-26T17:03:16.449Z",
+   "ended_at": "2026-12-26T17:10:53.019Z",
    "mode": "output",
    "model": "opus",
    "effort": "low",
@@ -77,42 +77,42 @@
    "totals": {
     "calls": 12,
     "ok": 12,
-    "input": 5807,
+    "input": 5795,
     "cache_write": 0,
     "cache_read": 0,
-    "output": 91844,
-    "thinking": 879,
-    "cost_usd": 1.860108,
-    "ms": 886341
+    "output": 92135,
+    "thinking": 922,
+    "cost_usd": 1.8658800000000002,
+    "ms": 890262
    },
-   "pct_per_million_output": 76.21619267453508,
-   "pct_per_usd": 3.7632223505301843,
+   "pct_per_million_output": 75.97547077657785,
+   "pct_per_usd": 3.751581023431303,
    "estimates": {
     "five_hour": {
      "pre": 0,
      "post": 7,
      "delta": 7,
      "method": "stepfit",
-     "output_tokens": 1407749.990317392,
-     "usd": 28.469552513790056,
-     "output_tokens_low": 1148050,
-     "output_tokens_high": 1530733.3333333333,
+     "output_tokens": 1403399.750497635,
+     "usd": 28.38198432980767,
+     "output_tokens_low": 1151687.5,
+     "output_tokens_high": 1535583.3333333333,
      "stepfit": {
       "crossings": 5,
-      "output_tokens": 1407749.990317392,
-      "usd": 28.469552513790056,
-      "r2": 0.9831609141974231,
-      "delta_fit": 6.533674876340268
+      "output_tokens": 1403399.750497635,
+      "usd": 28.38198432980767,
+      "r2": 0.9829630622279312,
+      "delta_fit": 6.574170355102315
      }
     },
     "seven_day": {
-     "pre": 6,
+     "pre": 7,
      "post": 7,
-     "delta": 1,
-     "method": "simple",
-     "output_tokens": 9184400,
-     "usd": 186.01080000000002,
-     "output_tokens_low": 4592200,
+     "delta": 0,
+     "method": null,
+     "output_tokens": null,
+     "usd": null,
+     "output_tokens_low": null,
      "output_tokens_high": null,
      "stepfit": null
     }
