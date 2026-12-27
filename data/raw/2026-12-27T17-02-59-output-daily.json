@@ -1,0 +1,785 @@
+{
+ "id": "2026-12-27T17-02-59-output-daily",
+ "version": 2,
+ "started_at": "2026-12-27T17:02:59.983Z",
+ "ended_at": "2026-12-27T17:10:40.498Z",
+ "mode": "output",
+ "model": "opus",
+ "effort": "low",
+ "meter": "stream",
+ "label": "daily",
+ "note": "",
+ "params": {
+  "targetPct": 5,
+  "untilLimit": false,
+  "maxCalls": 400,
+  "words": 4000,
+  "inputTokens": 60000,
+  "concurrency": 2
+ },
+ "runner": {
+  "host": "runnervmee2he",
+  "ci": true,
+  "claude_version": "2.1.358 (Claude Code)"
+ },
+ "pre": {
+  "at": "2026-12-27T17:03:01.654Z",
+  "five_hour": {
+   "utilization": 0,
+   "resets_at": "2026-12-27T22:00:00.000Z"
+  },
+  "seven_day": {
+   "utilization": 0,
+   "resets_at": "2027-01-03T12:00:00.000Z"
+  }
+ },
+ "post": {
+  "at": "2026-12-27T17:10:40.498Z",
+  "five_hour": {
+   "utilization": 7,
+   "resets_at": "2026-12-27T22:00:00.000Z"
+  },
+  "seven_day": {
+   "utilization": 1,
+   "resets_at": "2027-01-03T12:00:00.000Z"
+  }
+ },
+ "samples": [
+  {
+   "at": "2026-12-27T17:03:01.654Z",
+   "calls": 0,
+   "ok": 0,
+   "input": 0,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 0,
+   "thinking": 0,
+   "cost_usd": 0,
+   "five_hour": 0,
+   "seven_day": 0,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  },
+  {
+   "at": "2026-12-27T17:04:30.094Z",
+   "calls": 1,
+   "ok": 1,
+   "input": 463,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 4,
+   "thinking": 0,
+   "cost_usd": 0.001932,
+   "five_hour": 0,
+   "seven_day": 0,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  },
+  {
+   "at": "2026-12-27T17:04:28.569Z",
+   "calls": 1,
+   "ok": 1,
+   "input": 463,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 4,
+   "thinking": 0,
+   "cost_usd": 0.001932,
+   "five_hour": 0,
+   "seven_day": 0,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  },
+  {
+   "at": "2026-12-27T17:05:56.205Z",
+   "calls": 3,
+   "ok": 3,
+   "input": 1435,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 19100,
+   "thinking": 37,
+   "cost_usd": 0.38774,
+   "five_hour": 2,
+   "seven_day": 0,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  },
+  {
+   "at": "2026-12-27T17:05:52.779Z",
+   "calls": 3,
+   "ok": 3,
+   "input": 1435,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 19100,
+   "thinking": 37,
+   "cost_usd": 0.38774,
+   "five_hour": 2,
+   "seven_day": 0,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  },
+  {
+   "at": "2026-12-27T17:07:17.646Z",
+   "calls": 5,
+   "ok": 5,
+   "input": 2409,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 36074,
+   "thinking": 37,
+   "cost_usd": 0.731116,
+   "five_hour": 3,
+   "seven_day": 0,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  },
+  {
+   "at": "2026-12-27T17:07:32.132Z",
+   "calls": 5,
+   "ok": 5,
+   "input": 2409,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 36074,
+   "thinking": 37,
+   "cost_usd": 0.731116,
+   "five_hour": 3,
+   "seven_day": 0,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  },
+  {
+   "at": "2026-12-27T17:09:06.946Z",
+   "calls": 7,
+   "ok": 7,
+   "input": 3384,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 53390,
+   "thinking": 100,
+   "cost_usd": 1.081336,
+   "five_hour": 4,
+   "seven_day": 0,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  },
+  {
+   "at": "2026-12-27T17:09:07.292Z",
+   "calls": 7,
+   "ok": 7,
+   "input": 3384,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 53390,
+   "thinking": 100,
+   "cost_usd": 1.081336,
+   "five_hour": 4,
+   "seven_day": 0,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  },
+  {
+   "at": "2026-12-27T17:10:29.547Z",
+   "calls": 9,
+   "ok": 9,
+   "input": 4356,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 73540,
+   "thinking": 862,
+   "cost_usd": 1.4882240000000002,
+   "five_hour": 6,
+   "seven_day": 0,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  },
+  {
+   "at": "2026-12-27T17:10:38.589Z",
+   "calls": 9,
+   "ok": 9,
+   "input": 4356,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 73540,
+   "thinking": 862,
+   "cost_usd": 1.4882240000000002,
+   "five_hour": 6,
+   "seven_day": 0,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  },
+  {
+   "at": "2026-12-27T17:10:40.498Z",
+   "calls": 12,
+   "ok": 12,
+   "input": 5795,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 90918,
+   "thinking": 896,
+   "cost_usd": 1.8415400000000002,
+   "five_hour": 7,
+   "seven_day": 1,
+   "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+   "status": "allowed"
+  }
+ ],
+ "calls": [
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 1659,
+   "input": 463,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 4,
+   "thinking": 0,
+   "cost_usd": 0.001932,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 2,
+   "meter": {
+    "at": "2026-12-27T17:03:01.654Z",
+    "five_hour": 0,
+    "seven_day": 0,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  },
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 88440,
+   "input": 486,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 9762,
+   "thinking": 37,
+   "cost_usd": 0.197184,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 31192,
+   "meter": {
+    "at": "2026-12-27T17:04:30.094Z",
+    "five_hour": 0,
+    "seven_day": 0,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  },
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 86913,
+   "input": 486,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 9334,
+   "thinking": 0,
+   "cost_usd": 0.188624,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 31033,
+   "meter": {
+    "at": "2026-12-27T17:04:28.569Z",
+    "five_hour": 0,
+    "seven_day": 0,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  },
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 86111,
+   "input": 487,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 8778,
+   "thinking": 0,
+   "cost_usd": 0.177508,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 28406,
+   "meter": {
+    "at": "2026-12-27T17:05:56.205Z",
+    "five_hour": 2,
+    "seven_day": 0,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.02,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  },
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 82683,
+   "input": 487,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 8196,
+   "thinking": 0,
+   "cost_usd": 0.16586800000000002,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 28475,
+   "meter": {
+    "at": "2026-12-27T17:05:52.779Z",
+    "five_hour": 2,
+    "seven_day": 0,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.02,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  },
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 81440,
+   "input": 486,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 8265,
+   "thinking": 0,
+   "cost_usd": 0.167244,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 27254,
+   "meter": {
+    "at": "2026-12-27T17:07:17.646Z",
+    "five_hour": 3,
+    "seven_day": 0,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.03,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  },
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 95925,
+   "input": 489,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 9051,
+   "thinking": 63,
+   "cost_usd": 0.18297600000000003,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 28880,
+   "meter": {
+    "at": "2026-12-27T17:07:32.132Z",
+    "five_hour": 3,
+    "seven_day": 0,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.03,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  },
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 94813,
+   "input": 488,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 10337,
+   "thinking": 717,
+   "cost_usd": 0.20869200000000002,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 31072,
+   "meter": {
+    "at": "2026-12-27T17:09:06.946Z",
+    "five_hour": 4,
+    "seven_day": 0,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.04,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  },
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 95158,
+   "input": 484,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 9813,
+   "thinking": 45,
+   "cost_usd": 0.198196,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 31037,
+   "meter": {
+    "at": "2026-12-27T17:09:07.292Z",
+    "five_hour": 4,
+    "seven_day": 0,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.04,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  },
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 82255,
+   "input": 489,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 7583,
+   "thinking": 0,
+   "cost_usd": 0.15361600000000003,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 25727,
+   "meter": {
+    "at": "2026-12-27T17:10:29.547Z",
+    "five_hour": 6,
+    "seven_day": 0,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.06,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  },
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 91295,
+   "input": 487,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 9791,
+   "thinking": 34,
+   "cost_usd": 0.197768,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 31759,
+   "meter": {
+    "at": "2026-12-27T17:10:38.589Z",
+    "five_hour": 6,
+    "seven_day": 0,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.06,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  },
+  {
+   "ok": true,
+   "exit": 0,
+   "ms": 1909,
+   "input": 463,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 4,
+   "thinking": 0,
+   "cost_usd": 0.001932,
+   "stop_reason": "end_turn",
+   "model": "claude-opus-5-6",
+   "result_chars": 2,
+   "meter": {
+    "at": "2026-12-27T17:10:40.498Z",
+    "five_hour": 7,
+    "seven_day": 1,
+    "five_hour_resets_at": "2026-12-27T22:00:00.000Z",
+    "seven_day_resets_at": "2027-01-03T12:00:00.000Z",
+    "status": "allowed",
+    "raw": {
+     "status": "allowed",
+     "resetsAt": 1798408800,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.07,
+       "resetsAt": 1798408800,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.01,
+       "resetsAt": 1798977600,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   },
+   "error": null
+  }
+ ],
+ "outcome": "target_reached",
+ "error": null
+}
