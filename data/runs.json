@@ -7840,5 +7840,63 @@
     "stepfit": null
    }
   }
+ },
+ {
+  "id": "2026-12-29T03-05-07-output-daily",
+  "started_at": "2026-12-29T03:05:07.786Z",
+  "ended_at": "2026-12-29T03:12:37.347Z",
+  "mode": "output",
+  "model": "opus",
+  "effort": "low",
+  "label": "daily",
+  "note": null,
+  "outcome": "target_reached",
+  "valid": true,
+  "ci": true,
+  "claude_version": "2.1.358 (Claude Code)",
+  "model_reported": "claude-opus-5-6",
+  "totals": {
+   "calls": 12,
+   "ok": 12,
+   "input": 5795,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 87812,
+   "thinking": 231,
+   "cost_usd": 1.7794200000000002,
+   "ms": 858853
+  },
+  "pct_per_million_output": 79.71575638864847,
+  "pct_per_usd": 3.9338660911982553,
+  "estimates": {
+   "five_hour": {
+    "pre": 0,
+    "post": 7,
+    "delta": 7,
+    "method": "stepfit",
+    "output_tokens": 1160820.9693192502,
+    "usd": 23.48964179639858,
+    "output_tokens_low": 1097650,
+    "output_tokens_high": 1463533.3333333333,
+    "stepfit": {
+     "crossings": 6,
+     "output_tokens": 1160820.9693192502,
+     "usd": 23.48964179639858,
+     "r2": 0.9886829074122626,
+     "delta_fit": 7.575339017186801
+    }
+   },
+   "seven_day": {
+    "pre": 2,
+    "post": 2,
+    "delta": 0,
+    "method": null,
+    "output_tokens": null,
+    "usd": null,
+    "output_tokens_low": null,
+    "output_tokens_high": null,
+    "stepfit": null
+   }
+  }
  }
 ]
